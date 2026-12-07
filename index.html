@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hassan Pizza — Kuala Lumpur</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #fff7ed; color: #1f2937; }
+  header { background: #ea580c; color: #fff; padding: 28px 20px; text-align: center; }
+  header h1 { margin: 0; font-size: 34px; }
+  header p { margin: 6px 0 0; }
+  main { max-width: 560px; margin: 0 auto; padding: 20px; }
+  .pizza { background: #fff; border: 1px solid #fed7aa; border-radius: 14px; padding: 16px; margin: 12px 0; }
+  .pizza h2 { margin: 0 0 4px; }
+  .pizza p { margin: 0; color: #6b7280; }
+  .price { font-weight: bold; color: #ea580c; font-size: 18px; }
+  button { display: block; width: 100%; padding: 14px; font-size: 18px; background: #ea580c; color: #fff; border: 0; border-radius: 12px; cursor: pointer; margin-top: 16px; }
+  #msg { text-align: center; font-weight: bold; color: #15803d; min-height: 1.4em; }
+  footer { text-align: center; color: #9ca3af; font-size: 13px; padding: 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🍕 Hassan Pizza</h1>
+  <p>Kuala Lumpur — hot, fresh, and fast</p>
+</header>
+<main>
+  <div class="pizza"><h2>Chicken Pizza</h2><p>Chicken, cheese, tomato sauce</p><p class="price">RM 25</p></div>
+  <div class="pizza"><h2>Beef Pepperoni Pizza</h2><p>Beef pepperoni, cheese, oregano</p><p class="price">RM 29</p></div>
+  <div class="pizza"><h2>Veggie Pizza</h2><p>Peppers, mushroom, onion, cheese</p><p class="price">RM 22</p></div>
+  <button onclick="document.getElementById('msg').textContent='Thank you! Your order is coming. 🍕'">Order Now</button>
+  <p id="msg"></p>
+  <p style="text-align:center;color:#6b7280;font-size:14px">Demo website — a sample of what the free Claude Code setup can build. It was made here as a sample, not built by FreeLLMAPI.</p>
+</main>
+<footer>Demo only — no real ordering, no payment.</footer>
+</body>
+</html>

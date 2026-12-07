@@ -1,0 +1,18 @@
+First test prompt for Claude Code + FreeLLMAPI
+================================================
+Copy and paste this into Claude Code after setup, in an empty test folder.
+Start SMALL. Do not start with a big website.
+
+Prompt:
+"Make me a simple one-page website in a single file called index.html.
+It is a pizza shop in Kuala Lumpur called 'Hassan Pizza'.
+It has a big title, a menu with 3 pizzas and prices in RM,
+a button that says 'Order Now', and a nice orange colour.
+Keep it simple and make sure it opens in a browser."
+
+Then:
+1. Open the index.html file it makes in your browser.
+2. Check the title, menu, prices, and button all show.
+3. If something is wrong, tell Claude Code in plain words what is wrong,
+   for example: "The button does not show. Fix it."
+4. Only after this small test works, ask it for a bigger website.
